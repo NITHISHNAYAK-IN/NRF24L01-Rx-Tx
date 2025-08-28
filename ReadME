@@ -1,13 +1,13 @@
 This project demonstrates how to utilize the NRF24L01 module for wireless data transmission and reception.
  
-NRF24L01 Pin	Arduino UNO Pin
-VCC	3.3V
-GND	GND
-CE	Pin 8
-CSN (or SCN)	Pin 7
-SCK	Pin 13
-MOSI	Pin 11
-MISO	Pin 12
+NRF24L01 Pin -	Arduino UNO Pin
+VCC            	3.3V
+GND	            GND
+CE	             Pin 8
+CSN (or SCN)   	Pin 7
+SCK	            Pin 13
+MOSI	           Pin 11
+MISO	           Pin 12
 
 Download/View the PDF from the repository for more details.
 
