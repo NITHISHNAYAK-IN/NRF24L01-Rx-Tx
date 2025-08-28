@@ -13,7 +13,7 @@ NRF24L01 Pin -	Arduino UNO Pin
 | MISO           | Pin 12           |
  -----------------------------------
 
-![NRF24L01 Wiring](nrf24l01-wiring.png)
+![NRF24L01 Pin-Out](https://raw.githubusercontent.com/NITHISHNAYAK-IN/NRF24L01-Rx-Tx/refs/heads/main/nrf24l01-wiring.png)
 
 nithishnayak.in@ieee.org
 nithishnayak.in@gmail.com
